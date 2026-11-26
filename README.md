@@ -1,8 +1,8 @@
 # One Line, One Laugh
 
 ![make.fun badge](https://make.fun/badge/u-deysumbrella-one-line-one-laugh-e0cdcda9.svg)
-![Rank](https://make.fun/badge/u-deysumbrella-one-line-one-laugh-e0cdcda9/yudhisutawan77/makefun-one-line-one-laugh/rank.svg)
-![Reward](https://make.fun/badge/u-deysumbrella-one-line-one-laugh-e0cdcda9/yudhisutawan77/makefun-one-line-one-laugh/reward.svg)
+![Rank](https://make.fun/badge/u-deysumbrella-one-line-one-laugh-e0cdcda9/yudhisutawan77/makefun-one-line-one-laugh-deys/rank.svg)
+![Reward](https://make.fun/badge/u-deysumbrella-one-line-one-laugh-e0cdcda9/yudhisutawan77/makefun-one-line-one-laugh-deys/reward.svg)
 
 [One Line, One Laugh on make.fun](https://make.fun/bounty/u-deysumbrella-one-line-one-laugh-e0cdcda9)
 
